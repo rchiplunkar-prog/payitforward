@@ -1,0 +1,3 @@
+event_id,event_name,event_type,event_date,event_city,event_state,member_ticket_price,nonmember_ticket_price,volunteer_ticket_price,ec_ticket_price
+501,Samvaad 2024,Samvaad,2024-05-20,Livingston,NJ,20,40,0,10
+502,Sujaag Seminar,Sujaag,2024-06-15,Edison,NJ,15,30,0,5

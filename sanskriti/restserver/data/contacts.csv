@@ -1,0 +1,4 @@
+contact_id,first_name,last_name,email,member_status,is_member,city,state,zip
+101,Amit,Sharma,amit@example.com,Active,True,Livingston,NJ,07039
+102,Sarah,Jones,sjones@test.com,Lapsed,False,New York,NY,10001
+103,Raj,Patel,raj.p@demo.com,Active,True,Edison,NJ,08817
